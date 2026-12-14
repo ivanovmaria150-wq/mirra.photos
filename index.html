@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Mirra Photos | Fotograf & Content Creator</title>
+
+    <!-- Cod Verificare Google Search Console -->
+    <meta name="google-site-verification" content="GVHby8wgwoJYiORrD3B1mdff-1HAjpciK7in-HfF2_U" />
+
+    <!-- SEO Meta Tags pentru Google Galați -->
+    <meta name="description" content="Fotograf profesionist în Galați și Brăila — Mirra Photos. Servicii foto pentru nunți, cununii civile, botezuri, ședințe de cuplu și portret.">
+    <meta name="keywords" content="foto galati, fotograf galati, fotograf nunta galati, foto cununie galati, fotograf botez galati, sedinta foto galati">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.placename" content="Galați, Romania">
+
+    <!-- Fonturi Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-main: #FAFAF8;
+            --surface: #FFFFFF;
+            --text-dark: #1A1A1A;
+            --text-muted: #666666;
+            --accent-gold: #C29B38;
+            --border-light: #EFEFEF;
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Montserrat', sans-serif;
+            --transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 24px; }
+
+        /* Navigație & Meniu Mobil */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(250, 250, 248, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-light);
+            padding: 16px 0;
+        }
+        .nav-inner { display: flex; justify-content: space-between; align-items: center; position: relative; }
+        .brand-logo {
+            font-family: var(--font-serif);
+            font-size: clamp(22px, 5vw, 28px);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .brand-logo span { color: var(--accent-gold); }
+
+        .nav-menu { display: flex; gap: 28px; list-style: none; align-items: center; }
+        .nav-menu a {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-menu a:hover { color: var(--accent-gold); }
+        .btn-nav-book {
+            background-color: var(--text-dark);
+            color: #FFFFFF !important;
+            padding: 9px 18px;
+            border-radius: 50px;
+            font-size: 11px !important;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+        .btn-nav-book:hover { background-color: var(--accent-gold); }
+
+        .mobile-menu-btn {
+            display: none;
+            background: transparent;
+            border: none;
+            font-size: 22px;
+            color: var(--text-dark);
+            cursor: pointer;
+            padding: 6px;
+        }
+
+        /* Hero */
+        .hero-section { padding: clamp(40px, 7vw, 80px) 0 30px; text-align: center; }
+        .hero-subtitle {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(34px, 6.5vw, 64px);
+            font-weight: 400;
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+        .hero-desc {
+            color: var(--text-muted);
+            font-size: clamp(14px, 3.5vw, 16px);
+            max-width: 580px;
+            margin: 0 auto 28px;
+            font-weight: 300;
+            padding: 0 10px;
+        }
+        .hero-buttons { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 28px;
+            border-radius: 50px;
+            font-size: 12px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            min-height: 46px;
+        }
+        .btn-dark { background: var(--text-dark); color: #FFFFFF; }
+        .btn-dark:hover { background: var(--accent-gold); }
+        .btn-light { border: 1px solid var(--text-dark); color: var(--text-dark); background: transparent; }
+        .btn-light:hover { background: var(--text-dark); color: #FFFFFF; }
+
+        /* Secțiunea Despre / Povestea Mea (Acum la început) */
+        .about-section {
+            padding: clamp(50px, 7vw, 90px) 0;
+            background: var(--surface);
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+        .about-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 50px;
+            align-items: center;
+        }
+        .about-images-duo {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+        .about-img-box {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+        }
+        .about-img-box:first-child {
+            margin-top: 20px;
+        }
+        .about-img-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+        }
+        .about-img-caption {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-gold);
+            text-align: center;
+            padding: 8px 0 0;
+            font-weight: 500;
+        }
+        .about-text .sec-tag {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .about-text h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(28px, 4.5vw, 42px);
+            line-height: 1.25;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+        .about-text p {
+            color: var(--text-muted);
+            font-size: clamp(14px, 3vw, 15px);
+            margin-bottom: 16px;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+        .about-quote {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: clamp(17px, 3.5vw, 20px);
+            color: var(--text-dark);
+            border-left: 2px solid var(--accent-gold);
+            padding-left: 16px;
+            margin: 20px 0;
+            line-height: 1.5;
+        }
+
+        /* Filtre Galerie */
+        .portfolio-section { padding: 60px 0 80px; }
+        .portfolio-header { text-align: center; margin-bottom: 35px; }
+        .portfolio-header .sec-tag {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .portfolio-header h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(30px, 5vw, 42px);
+            font-weight: 400;
+        }
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            padding: 0 10px;
+        }
+        .filter-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-family: var(--font-sans);
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            color: var(--text-muted);
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+        .filter-btn.active, .filter-btn:hover {
+            color: var(--text-dark);
+            border-color: var(--accent-gold);
+            background: rgba(194, 155, 56, 0.08);
+            font-weight: 600;
+        }
+
+        /* Albume / Foldere */
+        .album-block {
+            margin-bottom: 50px;
+            background: var(--surface);
+            padding: clamp(20px, 4vw, 36px) clamp(16px, 3vw, 30px);
+            border-radius: 6px;
+            border: 1px solid var(--border-light);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+            transition: var(--transition);
+        }
+        .album-header {
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-light);
+        }
+        .album-header .album-tag {
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 4px;
+        }
+        .album-header h3 {
+            font-family: var(--font-serif);
+            font-size: clamp(24px, 4.5vw, 32px);
+            font-weight: 400;
+            color: var(--text-dark);
+        }
+
+        /* Grid Masonry Optimizat */
+        .album-grid {
+            column-count: 3;
+            column-gap: 14px;
+        }
+        .gallery-card {
+            break-inside: avoid;
+            margin-bottom: 14px;
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            background: #EBEBEB;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            transition: var(--transition);
+        }
+        .gallery-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+        .gallery-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .gallery-card:hover img {
+            transform: scale(1.03);
+        }
+
+        /* Secțiunea Pachete & Servicii */
+        .packages-section { padding: clamp(60px, 8vw, 110px) 0; }
+        .packages-header { text-align: center; margin-bottom: 45px; }
+        .packages-header .sec-tag {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .packages-header h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(30px, 5vw, 42px);
+            font-weight: 400;
+            margin-bottom: 10px;
+        }
+        .packages-header p {
+            color: var(--text-muted);
+            font-size: 14px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            align-items: stretch;
+        }
+        .package-card {
+            background: var(--surface);
+            padding: clamp(28px, 4vw, 40px) clamp(20px, 3vw, 32px);
+            border: 1px solid var(--border-light);
+            border-radius: 6px;
+            text-align: left;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .package-card.featured {
+            border-color: var(--accent-gold);
+            box-shadow: 0 10px 35px rgba(194, 155, 56, 0.08);
+            position: relative;
+        }
+        .featured-badge {
+            position: absolute;
+            top: -11px;
+            right: 20px;
+            background: var(--accent-gold);
+            color: #FFF;
+            font-size: 9px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        .package-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+        }
+        .package-card h3 {
+            font-family: var(--font-serif);
+            font-size: clamp(22px, 4vw, 26px);
+            font-weight: 400;
+            margin-bottom: 6px;
+        }
+        .package-card .pkg-desc {
+            color: var(--text-muted);
+            font-size: 13px;
+            margin-bottom: 20px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--border-light);
+        }
+        .pkg-group-title {
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            font-weight: 600;
+            margin: 14px 0 8px;
+            display: block;
+        }
+        .package-features { list-style: none; margin-bottom: 20px; }
+        .package-features li {
+            font-size: 13px;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            line-height: 1.5;
+        }
+        .package-features li i {
+            color: var(--accent-gold);
+            font-size: 13px;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        /* Footer & Contact */
+        .footer-cta {
+            background: #111111;
+            color: #FFFFFF;
+            padding: clamp(60px, 8vw, 90px) 0 35px;
+            text-align: center;
+        }
+        .footer-cta h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(28px, 5vw, 46px);
+            font-weight: 400;
+            margin-bottom: 14px;
+        }
+        .footer-cta p {
+            color: #A0A0A0;
+            font-size: clamp(14px, 3.5vw, 16px);
+            max-width: 540px;
+            margin: 0 auto 35px;
+            font-weight: 300;
+            padding: 0 16px;
+        }
+        .contact-btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+            padding: 0 16px;
+        }
+        .btn-wa { background: #25D366; color: #FFFFFF; }
+        .btn-wa:hover { background: #1EBE5D; }
+        .btn-ig {
+            background: linear-gradient(45deg, #F09433 0%, #E6683C 25%, #DC2743 50%, #CC2366 75%, #BC1888 100%);
+            color: #FFFFFF;
+        }
+        .copyright-bar {
+            border-top: 1px solid #222222;
+            padding-top: 25px;
+            font-size: 11px;
+            color: #666666;
+            letter-spacing: 1px;
+        }
+
+        /* Lightbox */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+        .lightbox-modal img {
+            max-width: 95%;
+            max-height: 85vh;
+            border-radius: 2px;
+            object-fit: contain;
+        }
+        .lightbox-close-btn {
+            position: absolute;
+            top: 16px;
+            right: 20px;
+            color: #FFFFFF;
+            font-size: 36px;
+            cursor: pointer;
+            padding: 8px;
+            line-height: 1;
+        }
+
+        /* Reguli Mobile Meniu & Responsive */
+        @media (max-width: 850px) {
+            .mobile-menu-btn { display: block; }
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(250, 250, 248, 0.98);
+                backdrop-filter: blur(10px);
+                border-bottom: 1px solid var(--border-light);
+                padding: 24px;
+                gap: 20px;
+                box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+            }
+            .nav-menu.active { display: flex; }
+            .nav-menu a { font-size: 13px; }
+            .about-layout { grid-template-columns: 1fr; gap: 35px; }
+            .album-grid { column-count: 2; column-gap: 10px; }
+            .gallery-card { margin-bottom: 10px; }
+            .container { padding: 0 16px; }
+            .btn { width: 100%; max-width: 320px; }
+        }
+
+        @media (max-width: 480px) {
+            .album-grid { column-count: 1; }
+            .hero-buttons .btn { width: 100%; max-width: 100%; }
+            .contact-btn-group .btn { width: 100%; max-width: 100%; }
+            .packages-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+    <!-- Extensie pentru conturi și programări, fără modificarea CSS-ului original -->
+    <style>
+        /* Extensie pentru site-ul original Mirra Photos. CSS-ul original rămâne intact. */
+        :root { --portal-gold: #c29b38; --portal-black: #1a1a1a; --portal-serif: 'Cormorant Garamond', Georgia, serif; --portal-sans: 'Montserrat', sans-serif; }
+        .mirra-app [hidden], .mirra-db-gallery[hidden] { display: none !important; }
+        .mirra-app { padding: 94px 0 110px; background: #fafaf8; border-top: 1px solid #eee; }
+        .mirra-app .mirra-heading { text-align: center; max-width: 800px; margin: 0 auto 45px; }
+        .mirra-app .mirra-heading .eyebrow, .mirra-db-gallery .eyebrow {font:600 10px var(--portal-sans); letter-spacing:3px; text-transform:uppercase; color:var(--portal-gold);margin-bottom:9px}
+        .mirra-app .mirra-heading h2, .mirra-db-gallery h2 {font:400 clamp(35px,5vw,52px)/1.15 var(--portal-serif); margin:0 0 14px;}
+        .mirra-app .mirra-heading p {color:#747474;font-size:14px;line-height:1.8}
+        .mirra-app .mirra-grid {display:grid;grid-template-columns:minmax(0, 0.91fr) minmax(0, 1.12fr); background:#fff; border:1px solid #ece9e4; min-height:520px;box-shadow:0 8px 32px rgba(24,21,18,.025)}
+        .mirra-app .mirra-photo {position:relative; min-height:480px; background:linear-gradient(0deg,rgba(18,16,13,.75),rgba(27,25,21,.05) 75%), url('imagini/despre.jpg') center 33%/cover, #39342b;color:#fff;display:flex;align-items:end;padding:48px}
+        .mirra-app .mirra-photo blockquote{margin:0;max-width:390px;font:italic 32px/1.2 var(--portal-serif);}
+        .mirra-app .mirra-photo .mirra-small{font:600 10px var(--portal-sans);letter-spacing:2.4px;text-transform:uppercase;color:#f0d8a7;margin-bottom:14px;display:block}
+        .mirra-app .mirra-content{padding:clamp(24px,4.3vw,52px);min-width:0}
+        .mirra-app .mirra-content h3 {font:400 35px/1.12 var(--portal-serif);margin:8px 0 11px}
+        .mirra-app .mirra-content .intro {color:#6e6e6e;font-size:13px;line-height:1.7;margin:0 0 25px}
+        .mirra-app .mirra-tabs {display:flex;gap:30px;border-bottom:1px solid #eae7e2;margin-bottom:25px}
+        .mirra-app .mirra-tab{padding:10px 0 13px;background:none;border:0;border-bottom:2px solid transparent;color:#858585;font:600 11px var(--portal-sans);text-transform:uppercase;letter-spacing:1px;cursor:pointer}
+        .mirra-app .mirra-tab.active{border-bottom-color:#c29b38;color:#191919}
+        .mirra-app .mirra-two {display:grid;grid-template-columns:1fr 1fr;gap:14px}
+        .mirra-app .mirra-field{display:flex;flex-direction:column;gap:7px;margin-bottom:15px;min-width:0}
+        .mirra-app .mirra-field label {font:600 10px var(--portal-sans);text-transform:uppercase;letter-spacing:1.2px;color:#656565}
+        .mirra-app .mirra-field input,.mirra-app .mirra-field select,.mirra-app .mirra-field textarea {width:100%;border:1px solid #e3dfd7;background:#fff;min-height:46px;padding:12px 14px;outline:none;border-radius:2px;color:#222;font:400 13px var(--portal-sans)}
+        .mirra-app .mirra-field textarea{min-height:86px;resize:vertical}
+        .mirra-app .mirra-field input:focus,.mirra-app .mirra-field select:focus,.mirra-app .mirra-field textarea:focus{border-color:#c29b38}
+        .mirra-app .mirra-button{border:1px solid #191919;background:#191919;color:#fff;padding:14px 24px;min-height:46px;cursor:pointer;font:600 11px var(--portal-sans);text-transform:uppercase;letter-spacing:1.5px;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:.2s}
+        .mirra-app .mirra-button:hover{background:#c29b38;border-color:#c29b38}
+        .mirra-app .mirra-button.outline{background:#fff;color:#191919}
+        .mirra-app .mirra-button.outline:hover{color:#fff;background:#191919}
+        .mirra-app .mirra-button:disabled{opacity:.5;cursor:wait}
+        .mirra-app .mirra-alert{display:none;margin:13px 0 18px;padding:12px 14px;border-left:2px solid #c29b38;background:#faf5e8;color:#67512a;font-size:12px;line-height:1.6}
+        .mirra-app .mirra-alert.error{display:block;background:#fff0ee;color:#8c3228;border-color:#b44b42}
+        .mirra-app .mirra-alert.success{display:block;background:#edf5ee;color:#366343;border-color:#599568}
+        .mirra-app .mirra-card{border:1px solid #eee9e3;background:#fff;padding:20px;margin:16px 0}
+        .mirra-app .mirra-card-header{display:flex;justify-content:space-between;gap:12px;align-items:start}
+        .mirra-app .mirra-card-title{font:500 25px/1.2 var(--portal-serif);margin:0 0 4px}
+        .mirra-app .mirra-muted{font:400 12px/1.7 var(--portal-sans);color:#797979}
+        .mirra-app .mirra-chip{display:inline-block;white-space:nowrap;background:#f5f0e4;color:#896d31;padding:5px 10px;font:600 10px var(--portal-sans);letter-spacing:.2px}
+        .mirra-app .mirra-chip.confirmat,.mirra-app .mirra-chip.finalizat{background:#e8f2e9;color:#426747}
+        .mirra-app .mirra-chip.anulat{background:#f6ecea;color:#9c5149}
+        .mirra-app .mirra-account-top{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:22px;padding-bottom:17px;border-bottom:1px solid #eee}
+        .mirra-app .mirra-account-top strong {font:500 25px var(--portal-serif);display:block}
+        .mirra-app .mirra-account-top .mirra-muted{display:block}
+        .mirra-app .mirra-row-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
+        .mirra-app .mirra-mini{border:1px solid #d9cebc;background:#fff;color:#252525;padding:8px 12px;cursor:pointer;font:600 10px var(--portal-sans);letter-spacing:.6px;transition:.2s}
+        .mirra-app .mirra-mini:hover{border-color:#c29b38;color:#9b762a}
+        .mirra-app .mirra-mini.danger {color:#a45e54}
+        .mirra-app .mirra-subtitle{font:500 29px var(--portal-serif);margin:24px 0 10px}
+        .mirra-app .mirra-separator{border:0;border-top:1px solid #eee7db;margin:26px 0}
+        .mirra-app .mirra-status-select{width:auto;min-height:35px;border:1px solid #dfd6c8;background:#fff;padding:5px 8px;font:400 12px var(--portal-sans)}
+        .mirra-app .mirra-split{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+        .mirra-db-gallery{background:#fff;padding:20px 0 70px;border-top:1px solid #eee}
+        .mirra-db-gallery .mirra-db-head{text-align:center;margin:30px auto 35px}
+        .mirra-db-gallery .mirra-db-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+        .mirra-db-gallery .mirra-db-item{background:#faf9f6;border:1px solid #eee;overflow:hidden}
+        .mirra-db-gallery .mirra-db-image{height:230px;position:relative;background:linear-gradient(130deg,#e8e0d3,#cbbda7);overflow:hidden;display:flex;align-items:center;justify-content:center}
+        .mirra-db-gallery .mirra-db-image img{display:block;width:100%;height:100%;object-fit:cover}
+        .mirra-db-gallery .mirra-db-image .mirra-fallback{font:italic 28px var(--portal-serif);color:#fff}
+        .mirra-db-gallery .mirra-db-caption{padding:18px}
+        .mirra-db-gallery .mirra-db-caption h3{font:500 25px var(--portal-serif);margin:0 0 4px}
+        .mirra-db-gallery .mirra-db-caption p{color:#777;font-size:12px;margin:0}
+        @media(max-width:850px){.mirra-app .mirra-grid{grid-template-columns:1fr}.mirra-app .mirra-photo{min-height:300px;padding:32px}.mirra-app{padding:60px 0}.mirra-db-gallery .mirra-db-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+        @media(max-width:540px){.mirra-app .mirra-two{grid-template-columns:1fr;gap:0}.mirra-app .mirra-content{padding:25px 18px}.mirra-app .mirra-photo{min-height:260px}.mirra-app .mirra-photo blockquote{font-size:27px}.mirra-db-gallery .mirra-db-items{grid-template-columns:1fr}}
+
+    </style>
+</head>
+<body>
+
+<!-- Navigație cu Meniu Responsive -->
+<nav>
+    <div class="container nav-inner">
+        <a href="#" class="brand-logo">Mirra<span>.</span>Photos</a>
+
+        <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Meniu">
+            <i class="fas fa-bars" id="menuIcon"></i>
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#despre" onclick="closeMenu()">Povestea Mea</a></li>
+            <li><a href="#portofoliu" onclick="closeMenu()">Portofoliu</a></li>
+            <li><a href="#pachete" onclick="closeMenu()">Pachete</a></li>
+            <li><a href="#cont" onclick="closeMenu()">Cont &amp; Programări</a></li>
+            <li>
+                <a href="https://wa.me/40751410122?text=Buna!%20As%20dori%20o%20oferta%20pentru%20un%20eveniment%20/%20sedinta%20foto." target="_blank" class="btn-nav-book">
+                    <i class="fab fa-whatsapp"></i> Rezervă o Dată
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Header Hero -->
+<header class="hero-section">
+    <div class="container">
+        <p class="hero-subtitle">Events • Portraits • Love Stories 🥂</p>
+        <h1 class="hero-title">Caut emoții, stilizez realitatea.</h1>
+        <p class="hero-desc">Cadre curate, luminoase și autentice. Cu baza în Galați • Disponibilă oriunde ✈️</p>
+        <div class="hero-buttons">
+            <a href="#portofoliu" class="btn btn-dark">Vezi Portofoliul</a>
+            <a href="https://wa.me/40751410122?text=Buna!%20As%20dori%20o%20oferta%20pentru%20un%20eveniment%20/%20sedinta%20foto." target="_blank" class="btn btn-light">
+                <i class="fab fa-whatsapp"></i> Contact WhatsApp
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- Secțiunea Despre / Povestea Mea (Afișată chiar la început) -->
+<section class="about-section" id="despre">
+    <div class="container about-layout">
+        <div class="about-images-duo">
+            <div class="about-img-box">
+                <img src="imagini/despre.jpg" alt="Mirra Photos" loading="lazy">
+                <p class="about-img-caption">Portret</p>
+            </div>
+            <div class="about-img-box">
+                <img src="imagini/behind.jpg" alt="În spatele camerei" loading="lazy">
+                <p class="about-img-caption">Behind the action</p>
+            </div>
+        </div>
+
+        <div class="about-text">
+            <p class="sec-tag">Despre Mine & Pasiunea Mea</p>
+            <h2>Fotografia este pasiunea care mă face să uit de toate.</h2>
+
+            <p>Acum ceva timp am auzit într-un podcast o idee care mi-a rămas în minte: <em>„Dacă vrei să ai o viață fericită, găsește ceva care nu te face să simți că muncești.”</em> Atunci am ascultat-o, dar nu am înțeles-o cu adevărat. Astăzi îi înțeleg sensul.</p>
+
+            <p>În perioada aceea îmi puneam mereu aceeași întrebare: <em>„Ce vreau, de fapt, să fac cu viața mea?”</em> Simțeam că nu îmi găsisem locul. Și, dintr-odată, fotografia a apărut de nicăieri. Parcă a fost răspunsul la întrebarea pe care o purtam de atâta timp. Nu am căutat-o eu. Ea m-a găsit pe mine.</p>
+
+            <div class="about-quote">
+                „Iar atunci când privesc prin vizorul camerei, parcă văd lumea altfel: mai caldă, mai liniștită și mai luminoasă.”
+            </div>
+
+            <p>Fiecare ședință foto înseamnă mai mult decât niște imagini. Înseamnă oameni, emoții și momente care merită păstrate. Tocmai de aceea sunt recunoscătoare fiecărei persoane care îmi oferă încrederea de a fi parte din momentele ei speciale. Pentru voi poate sunt câteva fotografii, pentru mine sunt povești pe care am privilegiul să le păstrez vii.</p>
+
+            <p>Poate că uneori răspunsurile pe care le căutăm nu apar atunci când le forțăm, ci atunci când suntem pregătiți să le primim. Pentru mine, răspunsul a fost fotografia. 🤍</p>
+        </div>
+    </div>
+</section>
+
+<!-- Galeria Foto Structurată pe Albume (Masonry Responsive) -->
+<section class="portfolio-section" id="portofoliu">
+    <div class="container">
+        <div class="portfolio-header">
+            <p class="sec-tag">Portofoliu</p>
+            <h2>Albume & Evenimente Recente</h2>
+        </div>
+
+        <!-- Filtre Categorii -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" onclick="applyFilter('all')">Toate Albumele</button>
+            <button class="filter-btn" onclick="applyFilter('events')">Nunți & Cununii</button>
+            <button class="filter-btn" onclick="applyFilter('love')">Love Stories</button>
+            <button class="filter-btn" onclick="applyFilter('portraits')">Portrete & Editorial</button>
+            <button class="filter-btn" onclick="applyFilter('botez')">Botez & Familie</button>
+        </div>
+
+        <!-- 1. ALBUM: CLAUDIA & CIPRIAN -->
+        <div class="album-block" data-category="events">
+            <div class="album-header">
+                <span class="album-tag">Nunți & Cununii</span>
+                <h3>Claudia & Ciprian</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia15.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia16.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia17.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-claudia18.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 2. ALBUM: RALUCA & MARIUS -->
+        <div class="album-block" data-category="events">
+            <div class="album-header">
+                <span class="album-tag">Nunți & Cununii</span>
+                <h3>Raluca & Marius</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius15.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius16.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius17.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius18.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius19.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius20.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius21.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius22.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius23.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius24.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius25.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius26.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius27.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius28.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius29.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius30.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius31.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius32.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius33.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius34.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius35.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius36.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius37.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius38.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius39.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-raluca&marius40.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 3. ALBUM: DANIEL & ANDREEA -->
+        <div class="album-block" data-category="events">
+            <div class="album-header">
+                <span class="album-tag">Nunți & Cununii</span>
+                <h3>Daniel & Andreea</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea15.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea16.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea17.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea18.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea19.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea20.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea21.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea22.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea23.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea24.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea25.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-daniel&andreea26.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 4. ALBUM: ITALIAN WEDDING -->
+        <div class="album-block" data-category="events">
+            <div class="album-header">
+                <span class="album-tag">Nunți & Cununii</span>
+                <h3>Italian Wedding</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding15.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding16.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/nunta-italianwedding17.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 5. ALBUM: TEODORA & GEORGE -->
+        <div class="album-block" data-category="love">
+            <div class="album-header">
+                <span class="album-tag">Love Stories</span>
+                <h3>Teodora & George — Logodnă</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/logodna-teodora&george15.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 6. ALBUM: NADIA — ABSOLVIRE -->
+        <div class="album-block" data-category="portraits">
+            <div class="album-header">
+                <span class="album-tag">Portrete & Editorial</span>
+                <h3>Nadia — Absolvire</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/absolvire-nadia10.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 7. ALBUM: SECRET COFFEE -->
+        <div class="album-block" data-category="portraits">
+            <div class="album-header">
+                <span class="album-tag">Portrete & Editorial</span>
+                <h3>Secret Coffee — Business Photoshoot</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/businessphotoshoot-secretcoffe1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/businessphotoshoot-secretcoffe2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/businessphotoshoot-secretcoffe3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/businessphotoshoot-secretcoffe4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/businessphotoshoot-secretcoffe5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/businessphotoshoot-secretcoffe6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/businessphotoshoot-secretcoffe7.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 8. ALBUM: EVA — BABY PHOTOSHOOT & FAMILIE -->
+        <div class="album-block" data-category="portraits">
+            <div class="album-header">
+                <span class="album-tag">Portrete & Familie</span>
+                <h3>Eva & Tati — Baby Photoshoot & Familie</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/babyphotoshoot-eva1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/babyphotoshoot-eva2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/babyphotoshoot-eva3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/babyphotoshoot-eva4.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 9. ALBUM: AMELIA -->
+        <div class="album-block" data-category="botez">
+            <div class="album-header">
+                <span class="album-tag">Botez & Familie</span>
+                <h3>Amelia — Taina Botezului</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia15.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia16.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia17.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia18.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia19.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia20.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia21.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia22.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia23.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia24.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia25.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia26.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia27.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-amelia28.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 10. ALBUM: ANAIS -->
+        <div class="album-block" data-category="botez">
+            <div class="album-header">
+                <span class="album-tag">Botez & Familie</span>
+                <h3>Anais — Botez & Petrecere</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais15.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais16.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-anais17.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+        <!-- 11. ALBUM: ERIC GABRIEL & ACHIM IOAN -->
+        <div class="album-block" data-category="botez">
+            <div class="album-header">
+                <span class="album-tag">Botez & Familie</span>
+                <h3>Eric Gabriel & Achim Ioan — Botez</h3>
+            </div>
+            <div class="album-grid">
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan1.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan2.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan3.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan4.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan5.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan6.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan7.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan8.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan9.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan10.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan11.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan12.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan13.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan14.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan15.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan16.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan17.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan18.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan19.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan20.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan21.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan22.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan23.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan24.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan25.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan26.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan27.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan28.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan29.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan30.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan31.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan32.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan33.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan34.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan35.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan36.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan37.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan38.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan39.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan40.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan41.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan42.jpg" loading="lazy"></div>
+                <div class="gallery-card" onclick="showLightbox(this)"><img src="imagini/botez-ericgabriel&achimioan43.jpg" loading="lazy"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECȚIUNE NOUĂ: portofoliu adăugat din PostgreSQL. Galeria originală de mai sus rămâne intactă. -->
+<section class="mirra-db-gallery" id="mirra-db-gallery" hidden>
+    <div class="container">
+        <div class="mirra-db-head">
+            <p class="eyebrow">From the archives</p>
+            <h2>Proiecte noi din portofoliu</h2>
+        </div>
+        <div class="mirra-db-items" id="mirra-db-items"></div>
+    </div>
+</section>
+
+<!-- Pachete & Servicii -->
+<section class="packages-section" id="pachete">
+    <div class="container">
+        <div class="packages-header">
+            <p class="sec-tag">Investiție & Pachete</p>
+            <h2>Pachete Foto Personalizate</h2>
+            <p>O experiență completă, gândită pentru ca voi să vă bucurați din plin de fiecare moment.</p>
+        </div>
+
+        <div class="packages-grid">
+            <!-- Pachet Nuntă & Cununie (Complet) -->
+            <div class="package-card featured">
+                <span class="featured-badge">Pachet Complet</span>
+                <div>
+                    <h3>Cununie Civilă + Nuntă</h3>
+                    <p class="pkg-desc">Acoperire foto completă pentru întreaga voastră zi, fără limită rigidă de ore.</p>
+
+                    <span class="pkg-group-title">📸 Acoperire Foto</span>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span>Prezență pe parcursul întregului eveniment (pregătiri, cununie civilă, cununie religioasă, ședință foto miri și petrecere până la tort)</span></li>
+                        <li><i class="fas fa-check"></i> <span>Toate fotografiile reușite editate individual (corecție de culoare, luminozitate și încadrare)</span></li>
+                    </ul>
+
+                    <span class="pkg-group-title">🎁 Extra-uri Incluse Cadou</span>
+                    <ul class="package-features">
+                        <li><i class="fas fa-gift"></i> <span><strong>Preview rapid (15–20 fotografii editate)</strong> în primele 48h de la nuntă pentru rețelele sociale</span></li>
+                        <li><i class="fas fa-gift"></i> <span><strong>Ședință foto de logodnă (Love Story)</strong> realizată înainte de nuntă</span></li>
+                        <li><i class="fas fa-gift"></i> <span><strong>Consultanță pentru organizarea orarului foto</strong> (stabilim împreună cele mai bune ore pentru lumina naturală)</span></li>
+                        <li><i class="fas fa-gift"></i> <span><strong>Set cadou de 20 de fotografii printate</strong> pe hârtie foto premium</span></li>
+                        <li><i class="fas fa-gift"></i> <span><strong>Galerie online privată activă timp de 12 luni</strong>, securizată, de unde voi și invitații puteți descărca pozele</span></li>
+                        <li><i class="fas fa-gift"></i> <span><strong>Format dublu de predare:</strong> fișiere la rezoluție maximă (pentru print) + versiuni optimizate pentru telefon și social media</span></li>
+                    </ul>
+
+                    <span class="pkg-group-title">🚗 Transport & Detalii</span>
+                    <ul class="package-features">
+                        <li><i class="fas fa-car"></i> <span>Transport gratuit în zona Galați – Brăila (disponibilă oriunde cu decontarea combustibilului)</span></li>
+                        <li><i class="fas fa-book-open"></i> <span>Opțional: Albume foto profesionale (Photobook) premium cu copertă personalizată</span></li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/40751410122?text=Buna!%20As%20dori%20oferta%20detaliata%20pentru%20Pachetul%20Complet%20Nunta%20%2B%20Cununie." target="_blank" class="btn btn-dark" style="width: 100%; justify-content: center; margin-top: 20px;">
+                    <i class="fab fa-whatsapp"></i> Cere Ofertă Nuntă
+                </a>
+            </div>
+
+            <!-- Pachet Botez & Familie -->
+            <div class="package-card">
+                <div>
+                    <h3>Botez & Familie</h3>
+                    <p class="pkg-desc">Amintiri calde și luminoase de la primul mare eveniment din viața micuțului vostru.</p>
+
+                    <span class="pkg-group-title">📸 Ce este inclus</span>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span>Prezență la slujba de creștinare la biserică și petrecerea de la restaurant</span></li>
+                        <li><i class="fas fa-check"></i> <span>Mini-sesiune foto dedicată bebelușului și părinților</span></li>
+                        <li><i class="fas fa-check"></i> <span>Fotografii de grup și familie extinse cu toți invitații</span></li>
+                        <li><i class="fas fa-check"></i> <span>Toate cadrele reușite editate profesional la culori naturale</span></li>
+                        <li><i class="fas fa-gift"></i> <span>Galerie online privată securizată pentru descărcare rapidă</span></li>
+                        <li><i class="fas fa-car"></i> <span>Transport gratuit în Galați – Brăila</span></li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/40751410122?text=Buna!%20As%20dori%20detalii%20si%20disponibilitate%20pentru%20Botez." target="_blank" class="btn btn-light" style="width: 100%; justify-content: center; margin-top: 20px;">
+                    <i class="fab fa-whatsapp"></i> Cere Ofertă Botez
+                </a>
+            </div>
+
+            <!-- Pachet Portret & Love Story -->
+            <div class="package-card">
+                <div>
+                    <h3>Portret & Love Story</h3>
+                    <p class="pkg-desc">Ședințe foto individuale, de logodnă, aniversare sau de branding profesional.</p>
+
+                    <span class="pkg-group-title">📸 Ce este inclus</span>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span>Sesiune foto relaxată în natură, locații urbane sau acasă (1–2 ore)</span></li>
+                        <li><i class="fas fa-check"></i> <span>Ghidaj complet și prietenos pentru posturi, lumină și unghiuri avantajoase</span></li>
+                        <li><i class="fas fa-check"></i> <span>Minim 40 de cadre editate individual în stilul curat și luminos Mirra Photos</span></li>
+                        <li><i class="fas fa-gift"></i> <span>Galerie online dedicată pentru descărcare la rezoluție maximă</span></li>
+                        <li><i class="fas fa-bolt"></i> <span>Predare rapidă a fotografiilor</span></li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/40751410122?text=Buna!%20As%20dori%20sa%20programez%20o%20sedinta%20Portret%20/%20Love%20Story." target="_blank" class="btn btn-light" style="width: 100%; justify-content: center; margin-top: 20px;">
+                    <i class="fab fa-whatsapp"></i> Programează Ședință
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- EXTENSIE NOUĂ: conturi și programări. Tot conținutul original rămâne deasupra. -->
+<section class="mirra-app" id="cont">
+    <div class="container">
+        <div class="mirra-heading">
+            <div class="eyebrow">A little more personal</div>
+            <h2>Contul tău. Povestea noastră.</h2>
+            <p>Un spațiu simplu și elegant pentru programări, pentru a păstra legătura și pentru a organiza fiecare experiență foto.</p>
+        </div>
+
+        <div class="mirra-grid" id="mirra-app">
+            <div class="mirra-photo">
+                <div>
+                    <span class="mirra-small">Mirra Photos • Private studio</span>
+                    <blockquote>Every frame begins with a story worth telling.</blockquote>
+                </div>
+            </div>
+
+            <div class="mirra-content">
+                <div id="mirra-feedback" class="mirra-alert" role="status"></div>
+
+                <!-- VIZITATOR: autentificare / creare cont -->
+                <div id="mirra-guest">
+                    <div class="eyebrow">Your personal space</div>
+                    <h3>Bine ai venit.</h3>
+                    <p class="intro">Autentifică-te pentru a-ți vedea programările sau creează un cont pentru a solicita prima ședință foto.</p>
+                    <div class="mirra-tabs">
+                        <button type="button" class="mirra-tab active" id="mirra-tab-login">Autentificare</button>
+                        <button type="button" class="mirra-tab" id="mirra-tab-register">Creează cont</button>
+                    </div>
+
+                    <form id="mirra-login-form">
+                        <div class="mirra-field"><label for="mirra-login-email">E-mail</label><input id="mirra-login-email" name="email" type="email" autocomplete="username" placeholder="nume@exemplu.ro" required></div>
+                        <div class="mirra-field"><label for="mirra-login-password">Parolă</label><input id="mirra-login-password" name="parola" type="password" autocomplete="current-password" required></div>
+                        <button class="mirra-button" type="submit">Intră în cont <i class="fas fa-arrow-right"></i></button>
+                    </form>
+
+                    <form id="mirra-register-form" hidden>
+                        <div class="mirra-two">
+                            <div class="mirra-field"><label for="mirra-register-name">Nume complet</label><input id="mirra-register-name" name="nume" type="text" minlength="2" maxlength="100" autocomplete="name" required></div>
+                            <div class="mirra-field"><label for="mirra-register-phone">Telefon (opțional)</label><input id="mirra-register-phone" name="telefon" type="tel" maxlength="20" autocomplete="tel"></div>
+                        </div>
+                        <div class="mirra-field"><label for="mirra-register-email">E-mail</label><input id="mirra-register-email" name="email" type="email" autocomplete="email" required></div>
+                        <div class="mirra-field"><label for="mirra-register-password">Parolă (minimum 8 caractere)</label><input id="mirra-register-password" name="parola" type="password" minlength="8" maxlength="72" autocomplete="new-password" required></div>
+                        <button class="mirra-button" type="submit">Creează contul <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+
+                <!-- UTILIZATOR AUTENTIFICAT -->
+                <div id="mirra-signed-in" hidden>
+                    <div class="mirra-account-top">
+                        <div>
+                            <div class="eyebrow">My Mirra Photos</div>
+                            <strong id="mirra-welcome-name">Contul meu</strong>
+                            <span class="mirra-muted" id="mirra-welcome-role"></span>
+                        </div>
+                        <button class="mirra-mini" type="button" id="mirra-logout">Deconectare</button>
+                    </div>
+
+                    <!-- CLIENT: solicită și urmărește programările -->
+                    <div id="mirra-client-view" hidden>
+                        <h3>Solicită o programare</h3>
+                        <p class="intro">Selectează pachetul și data dorită. Solicitarea va fi salvată cu statusul „în așteptare”, până la confirmare.</p>
+                        <form id="mirra-booking-form">
+                            <div class="mirra-field"><label for="mirra-service">Pachet fotografic</label><select id="mirra-service" required><option value="">Se încarcă...</option></select></div>
+                            <div class="mirra-field"><label for="mirra-date">Data și ora dorită</label><input type="datetime-local" id="mirra-date" required></div>
+                            <button class="mirra-button" type="submit">Trimite solicitarea <i class="fas fa-arrow-right"></i></button>
+                        </form>
+                    </div>
+
+                    <!-- FOTOGRAF / ADMIN: vede programările aferente rolului -->
+                    <div id="mirra-staff-view" hidden>
+                        <h3>Organizarea ședințelor</h3>
+                        <p class="intro">Aici poți consulta programările și actualiza statusul, în funcție de rolul contului tău.</p>
+                        <p id="mirra-admin-link" hidden><a href="/admin/" class="mirra-button outline">Deschide panoul complet de administrare <i class="fas fa-arrow-right"></i></a></p>
+                    </div>
+
+                    <hr class="mirra-separator">
+                    <h3 class="mirra-subtitle" id="mirra-my-title">Programările mele</h3>
+                    <div id="mirra-my-bookings"><p class="mirra-muted">Se încarcă...</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer & Contact -->
+<footer class="footer-cta" id="contact">
+    <div class="container">
+        <h2>Hai să povestim despre evenimentul tău!</h2>
+        <p>Scrie-mi pe WhatsApp sau lasă-mi un mesaj pe Instagram pentru a verifica disponibilitatea datei tale.</p>
+
+        <div class="contact-btn-group">
+            <a href="https://wa.me/40751410122?text=Buna!%20As%20dori%20detalii%20despre%20disponibilitatea%20unei%20date." target="_blank" class="btn btn-wa">
+                <i class="fab fa-whatsapp"></i> WhatsApp (0751 410 122)
+            </a>
+            <a href="https://www.instagram.com/mirra.photos/" target="_blank" class="btn btn-ig">
+                <i class="fab fa-instagram"></i> Instagram @mirra.photos
+            </a>
+        </div>
+
+        <div class="copyright-bar">
+            <p>&copy; 2026 Mirra Photos. Toate drepturile rezervate.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Fereastră Lightbox -->
+<div class="lightbox-modal" id="lightboxModal" onclick="dismissLightbox()">
+    <span class="lightbox-close-btn">&times;</span>
+    <img id="lightboxImgTarget" src="" alt="Vizualizare Portofoliu">
+</div>
+
+<!-- Script Funcționalitate Meniu Mobil, Filtre & Lightbox -->
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById('navMenu');
+        const icon = document.getElementById('menuIcon');
+        menu.classList.toggle('active');
+        if (menu.classList.contains('active')) {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+        } else {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        }
+    }
+
+    function closeMenu() {
+        const menu = document.getElementById('navMenu');
+        const icon = document.getElementById('menuIcon');
+        if (menu.classList.contains('active')) {
+            menu.classList.remove('active');
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        }
+    }
+
+    function applyFilter(category) {
+        const albums = document.querySelectorAll('.album-block');
+        const btns = document.querySelectorAll('.filter-btn');
+
+        btns.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        albums.forEach(album => {
+            if (category === 'all' || album.getAttribute('data-category') === category) {
+                album.style.display = 'block';
+            } else {
+                album.style.display = 'none';
+            }
+        });
+    }
+
+    function showLightbox(element) {
+        const fullSrc = element.querySelector('img').getAttribute('src');
+        document.getElementById('lightboxImgTarget').setAttribute('src', fullSrc);
+        document.getElementById('lightboxModal').style.display = 'flex';
+    }
+
+    function dismissLightbox() {
+        document.getElementById('lightboxModal').style.display = 'none';
+    }
+</script>
+<!-- Scriptul pentru conturi/programări: nu modifică galeria, pachetele sau scripturile originale. -->
+<script>
+    // Extensie aditivă pentru HTML-ul original. Folosește același server și aceeași bază de date.
+    (() => {
+        'use strict';
+        const $ = id => document.getElementById(id);
+        const app = $('mirra-app');
+        if (!app) return;
+        let user = null;
+        let packages = [];
+
+        const el = (tag, text) => {
+            const node = document.createElement(tag);
+            if (text !== undefined) node.textContent = String(text);
+            return node;
+        };
+        const setHidden = (id, hidden) => { $(id).hidden = hidden; };
+        function alertBox(message, isError=false) {
+            const box=$('mirra-feedback');
+            box.textContent=message;
+            box.className='mirra-alert '+(isError?'error':'success');
+        }
+        function clearAlert() { $('mirra-feedback').className='mirra-alert'; $('mirra-feedback').textContent=''; }
+        async function call(url, options={}) {
+            const r=await fetch(url,{
+                credentials:'same-origin', ...options,
+                headers:{'Content-Type':'application/json',...(options.headers||{})}
+            });
+            const body=await r.json().catch(()=>({}));
+            if(!r.ok)throw Error(body.error||`Eroare HTTP ${r.status}`);
+            return body;
+        }
+        function formatDate(value) {
+            if (!value) return 'Dată necunoscută';
+            const match=String(value).match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+            return match?`${match[3]}.${match[2]}.${match[1]} • ${match[4]}:${match[5]}`:String(value);
+        }
+        function showTab(which) {
+            clearAlert();
+            setHidden('mirra-login-form',which!=='login');
+            setHidden('mirra-register-form',which!=='register');
+            $('mirra-tab-login').classList.toggle('active',which==='login');
+            $('mirra-tab-register').classList.toggle('active',which==='register');
+        }
+        function button(text, onclick, cls='mirra-mini') {
+            const b=el('button',text);b.type='button';b.className=cls;b.onclick=onclick;return b;
+        }
+        function roleName(role) {return {client:'Client',fotograf:'Fotograf',admin:'Administrator'}[role]||role;}
+
+        async function loadPackages() {
+            try {
+                packages=await call('/api/public/services');
+                const select=$('mirra-service');select.replaceChildren();
+                const placeholder=el('option','Alege un pachet foto');placeholder.value='';select.append(placeholder);
+                for(const pkg of packages) {
+                    const option=el('option',`${pkg.nume_serviciu} · ${Number(pkg.pret).toLocaleString('ro-RO')} lei`);
+                    option.value=String(pkg.id);select.append(option);
+                }
+                if(!packages.length) {
+                    const option=el('option','Nu sunt servicii disponibile');option.value='';select.replaceChildren(option);
+                }
+            } catch(err) {alertBox('Serviciile nu s-au încărcat: '+err.message,true);}
+        }
+
+        async function loadPortfolio() {
+            try {
+                const records=await call('/api/public/portfolio');
+                const container=$('mirra-db-items');container.replaceChildren();
+                if(!records.length) {setHidden('mirra-db-gallery',true);return;}
+                for(const record of records) {
+                    const card=el('article');card.className='mirra-db-item';
+                    const media=el('div');media.className='mirra-db-image';
+                    const image=el('img');image.alt=record.titlu||'Fotografie Mirra Photos';image.loading='lazy';
+                    const src=String(record.url_imagine||'');
+                    if (/^(https?:\/\/|\/|imagini\/)/i.test(src)) image.src=src;
+                    const fallback=()=>{image.remove();if(!media.querySelector('.mirra-fallback')){
+                        const name=el('span','Mirra Photos');name.className='mirra-fallback';media.append(name);
+                    }};
+                    image.onerror=()=>{
+                        // Fișierele demo au uneori /images/..., iar cele originale sunt în /imagini/.
+                        if(src.startsWith('/images/')&&!image.dataset.retried){
+                            image.dataset.retried='1';image.src='/imagini/'+src.split('/').pop();
+                        }else fallback();
+                    };
+                    if(image.getAttribute('src'))media.append(image); else fallback();
+                    const caption=el('div');caption.className='mirra-db-caption';
+                    caption.append(el('h3',record.titlu),el('p',record.categorie||'Fotografie'));
+                    if(record.descriere)caption.append(el('p',record.descriere));
+                    card.append(media,caption);container.append(card);
+                }
+                setHidden('mirra-db-gallery',false);
+            } catch(err) {
+                // Galerie originală rămâne afișată chiar dacă PostgreSQL nu răspunde.
+                setHidden('mirra-db-gallery',true);
+                console.warn('Portofoliul suplimentar:',err.message);
+            }
+        }
+
+        async function refreshUser() {
+            try {
+                const result=await call('/api/auth/me');
+                user=result.user;
+            } catch(err) {user=null;alertBox('Nu pot verifica sesiunea: '+err.message,true);}
+            setHidden('mirra-guest',Boolean(user));
+            setHidden('mirra-signed-in',!user);
+            if(!user)return;
+            $('mirra-welcome-name').textContent=user.nume;
+            $('mirra-welcome-role').textContent=roleName(user.rol)+' · '+user.email;
+            setHidden('mirra-client-view',user.rol!=='client');
+            setHidden('mirra-staff-view',user.rol==='client');
+            setHidden('mirra-admin-link',user.rol!=='admin');
+            await loadMyBookings();
+        }
+
+        function showEmpty(container,text) {
+            const p=el('p',text);p.className='mirra-muted';container.append(p);
+        }
+        async function loadMyBookings() {
+            if(!user)return;
+            const container=$('mirra-my-bookings');container.replaceChildren();
+            const role=user.rol;
+            try {
+                const bookings=await call('/api/me/bookings');
+                $('mirra-my-title').textContent=role==='client'?'Programările mele':role==='fotograf'?'Programările care îmi sunt alocate':'Toate programările';
+                if(!bookings.length){showEmpty(container,role==='client'?'Nu ai încă programări. Creează prima solicitare folosind formularul de mai sus.':'Nu există programări în această secțiune.');return;}
+                for(const b of bookings){
+                    const card=el('article');card.className='mirra-card';
+                    const head=el('div');head.className='mirra-card-header';
+                    const info=el('div');info.append(el('h4',b.nume_serviciu||'Serviciu foto'));
+                    info.firstChild.className='mirra-card-title';
+                    info.append(el('p',formatDate(b.data_ora)));
+                    info.lastChild.className='mirra-muted';
+                    if(role!=='client'){
+                        const who=el('p','Client: '+(b.client_nume||'#'+b.client_id));who.className='mirra-muted';info.append(who);
+                    }
+                    const chip=el('span',String(b.status).replaceAll('_',' '));chip.className='mirra-chip '+b.status;
+                    head.append(info,chip);card.append(head);
+                    if(b.fotograf_nume && role==='client'){
+                        const photo=el('p','Fotograf: '+b.fotograf_nume);photo.className='mirra-muted';card.append(photo);
+                    }
+                    const actions=el('div');actions.className='mirra-row-actions';
+                    if(role==='client'){
+                        if(['in_asteptare','confirmat'].includes(b.status)) {
+                            actions.append(button('Anulează solicitarea',async()=>{
+                                if(!confirm('Sigur dorești să anulezi această programare?'))return;
+                                try{await call(`/api/me/bookings/${b.id}/cancel`,{method:'PATCH'});await loadMyBookings();alertBox('Programarea a fost anulată.');}
+                                catch(e){alertBox(e.message,true);}
+                            },'mirra-mini danger'));
+                        }
+                        if(b.status==='finalizat'&&!b.review_id){
+                            actions.append(button('Lasă o recenzie',()=>showReviewForm(card,b.id)));
+                        } else if(b.review_id){
+                            const tag=el('span','Recenzie trimisă · '+b.review_rating+'/5');tag.className='mirra-chip confirmat';actions.append(tag);
+                        }
+                    } else {
+                        const select=el('select');select.className='mirra-status-select';
+                        for(const status of ['in_asteptare','confirmat','finalizat','anulat']){
+                            const op=el('option',status.replaceAll('_',' '));op.value=status;select.append(op);
+                        }
+                        select.value=b.status;
+                        actions.append(select,button('Salvează status',async()=>{
+                            try {await call(`/api/me/bookings/${b.id}/status`,{method:'PATCH',body:JSON.stringify({status:select.value})});await loadMyBookings();alertBox('Statusul a fost actualizat în PostgreSQL.');}
+                            catch(err){alertBox(err.message,true);}
+                        }));
+                    }
+                    card.append(actions);container.append(card);
+                }
+            }catch(err){showEmpty(container,'Nu am putut încărca programările: '+err.message);}
+        }
+        function showReviewForm(card,bookingId){
+            const existing=card.querySelector('.mirra-review-form');if(existing){existing.remove();return;}
+            const form=el('form');form.className='mirra-review-form';
+            const heading=el('h4','Cum a fost experiența?');heading.className='mirra-subtitle';form.append(heading);
+            const rating=el('select');rating.required=true;
+            for(let i=5;i>=1;i--){const option=el('option',i+' din 5 stele');option.value=i;rating.append(option);}
+            const comment=el('textarea');comment.placeholder='Câteva cuvinte despre experiență...';comment.maxLength=1000;
+            const f1=el('div');f1.className='mirra-field';f1.append(el('label','Rating'),rating);
+            const f2=el('div');f2.className='mirra-field';f2.append(el('label','Comentariu'),comment);
+            const save=el('button','Trimite recenzia');save.type='submit';save.className='mirra-button';
+            form.append(f1,f2,save);
+            form.onsubmit=async(e)=>{
+                e.preventDefault();save.disabled=true;
+                try{await call('/api/me/reviews',{method:'POST',body:JSON.stringify({booking_id:bookingId,rating:Number(rating.value),comentariu:comment.value})});await loadMyBookings();alertBox('Îți mulțumim pentru recenzie!');}
+                catch(err){alertBox(err.message,true);}finally{save.disabled=false;}
+            };
+            card.append(form);
+        }
+
+        async function handleForm(form,url) {
+            const data=Object.fromEntries(new FormData(form).entries());
+            const submit=form.querySelector('[type=submit]');
+            submit.disabled=true;clearAlert();
+            try {
+                await call(url,{method:'POST',body:JSON.stringify(data)});
+                form.reset();await refreshUser();await loadPackages();
+                alertBox('Bine ai venit! Contul tău este activ.');
+            } catch(err) {alertBox(err.message,true);}finally{submit.disabled=false;}
+        }
+        $('mirra-login-form').onsubmit=e=>{e.preventDefault();handleForm(e.currentTarget,'/api/auth/login');};
+        $('mirra-register-form').onsubmit=e=>{e.preventDefault();handleForm(e.currentTarget,'/api/auth/register');};
+        $('mirra-tab-login').onclick=()=>showTab('login');
+        $('mirra-tab-register').onclick=()=>showTab('register');
+        $('mirra-logout').onclick=async()=>{
+            try{await call('/api/auth/logout',{method:'POST'});await refreshUser();showTab('login');clearAlert();}
+            catch(err){alertBox(err.message,true);}
+        };
+        $('mirra-booking-form').onsubmit=async(e)=>{
+            e.preventDefault();clearAlert();
+            const form=e.currentTarget,submit=form.querySelector('[type=submit]');
+            const service_id=Number($('mirra-service').value),data_ora=$('mirra-date').value;
+            if(!service_id||!data_ora){alertBox('Alege pachetul și data dorită.',true);return;}
+            submit.disabled=true;
+            try{
+                await call('/api/me/bookings',{method:'POST',body:JSON.stringify({service_id,data_ora})});
+                form.reset();await loadMyBookings();alertBox('Solicitarea de programare a fost înregistrată în baza de date.');
+            }catch(err){alertBox(err.message,true);}finally{submit.disabled=false;}
+        };
+        // Browserul propune o dată viitoare; serverul validează formatul datei.
+        function fillMinDate(){const date=new Date();date.setMinutes(date.getMinutes()-date.getTimezoneOffset());$('mirra-date').min=date.toISOString().slice(0,16);}
+        fillMinDate();
+        showTab('login');
+        Promise.allSettled([refreshUser(),loadPackages(),loadPortfolio()]);
+    })();
+
+</script>
+</body>
+</html>
