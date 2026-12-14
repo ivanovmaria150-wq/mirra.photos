@@ -1,0 +1,1322 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirra Photos | Administrare</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --background: #fafaf8;
+            --white: #ffffff;
+            --dark: #1a1a1a;
+            --muted: #777777;
+            --gold: #c29b38;
+            --border: #ebe8e2;
+            --serif: 'Cormorant Garamond', Georgia, serif;
+            --sans: 'Montserrat', Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--dark);
+            font-family: var(--sans);
+            font-size: 13px;
+        }
+
+        button, input, select, textarea {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        header {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            padding: 25px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--serif);
+            font-size: 31px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .header-label {
+            font-size: 10px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1450px;
+            margin: 35px auto;
+            padding: 0 25px;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 230px minmax(0, 1fr);
+            gap: 30px;
+        }
+
+        .sidebar {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 26px 15px;
+            align-self: start;
+        }
+
+        .sidebar-title {
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: var(--gold);
+            font-weight: 600;
+            text-transform: uppercase;
+            padding: 0 12px 20px;
+        }
+
+        .nav-button {
+            display: block;
+            width: 100%;
+            text-align: left;
+            padding: 13px;
+            margin-bottom: 5px;
+            background: transparent;
+            border: 0;
+            border-left: 2px solid transparent;
+            color: #555;
+            font-size: 12px;
+        }
+
+        .nav-button:hover {
+            background: #faf8f3;
+        }
+
+        .nav-button.active {
+            background: #f8f5ee;
+            border-left-color: var(--gold);
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .main-content {
+            min-width: 0;
+        }
+
+        .eyebrow {
+            font-size: 10px;
+            color: var(--gold);
+            letter-spacing: 2.5px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .page-title {
+            font-family: var(--serif);
+            font-size: 55px;
+            font-weight: 400;
+            margin: 9px 0;
+        }
+
+        .description {
+            color: var(--muted);
+            line-height: 1.8;
+            margin-bottom: 28px;
+        }
+
+        .banner {
+            background: #f5f1e9;
+            border: 1px solid #eee6d8;
+            padding: 25px 30px;
+            margin-bottom: 24px;
+        }
+
+        .banner h2 {
+            font-family: var(--serif);
+            font-size: 31px;
+            font-weight: 400;
+            font-style: italic;
+            margin: 10px 0 0;
+        }
+
+        .statistics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .stat {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 20px;
+        }
+
+        .stat-label {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 10px;
+            color: var(--muted);
+        }
+
+        .stat-value {
+            font-family: var(--serif);
+            font-size: 34px;
+            margin-top: 5px;
+        }
+
+        .panel {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 27px;
+            min-height: 400px;
+        }
+
+        .panel-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            padding-bottom: 23px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .panel-header h2 {
+            font-family: var(--serif);
+            font-size: 34px;
+            font-weight: 400;
+            margin: 7px 0 0;
+        }
+
+        .primary-button {
+            padding: 14px 20px;
+            background: var(--dark);
+            border: 1px solid var(--dark);
+            color: white;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .primary-button:hover {
+            background: var(--gold);
+            border-color: var(--gold);
+        }
+
+        .secondary-button {
+            background: white;
+            border: 1px solid #ded7ca;
+            color: #333;
+            padding: 9px 11px;
+            font-size: 11px;
+        }
+
+        .secondary-button:hover {
+            border-color: var(--gold);
+        }
+
+        .secondary-button.danger {
+            color: #a14b43;
+        }
+
+        .tools {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin: 22px 0 15px;
+        }
+
+        #search {
+            border: 1px solid var(--border);
+            background: var(--background);
+            padding: 12px 15px;
+            width: 310px;
+            max-width: 100%;
+            outline: none;
+        }
+
+        #search:focus {
+            border-color: var(--gold);
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11px;
+        }
+
+        th, td {
+            padding: 14px 12px;
+            border-bottom: 1px solid var(--border);
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        th {
+            background: #fafaf8;
+            color: #81725e;
+            font-size: 10px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        td {
+            max-width: 230px;
+            overflow-wrap: anywhere;
+        }
+
+        td.actions {
+            white-space: nowrap;
+        }
+
+        td.actions button {
+            margin-right: 5px;
+            margin-bottom: 4px;
+        }
+
+        .status {
+            padding: 5px 10px;
+            border-radius: 20px;
+            background: #f2eee7;
+            color: #786d5e;
+            font-size: 10px;
+        }
+
+        .status.good {
+            background: #eaf3e9;
+            color: #437044;
+        }
+
+        .message {
+            display: none;
+            margin: 20px 0;
+            padding: 13px;
+            background: #eaf3e9;
+            color: #437044;
+        }
+
+        .message.error {
+            display: block;
+            background: #fff0ee;
+            color: #a2372d;
+        }
+
+        .message.success {
+            display: block;
+        }
+
+        dialog {
+            width: 520px;
+            max-width: calc(100vw - 30px);
+            padding: 30px;
+            border: 1px solid var(--border);
+            box-shadow: 0 25px 80px #0003;
+        }
+
+        dialog::backdrop {
+            background: #0008;
+        }
+
+        .dialog-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .dialog-header h2 {
+            font-family: var(--serif);
+            font-size: 35px;
+            font-weight: 400;
+            margin: 0;
+        }
+
+        .field {
+            margin-bottom: 17px;
+        }
+
+        .field label {
+            display: block;
+            margin-bottom: 7px;
+            color: #766b5e;
+            text-transform: uppercase;
+            font-size: 10px;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ded8cf;
+            background: white;
+            outline: none;
+        }
+
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .field textarea {
+            min-height: 75px;
+            resize: vertical;
+        }
+
+        #formFields {
+            max-height: 55vh;
+            overflow-y: auto;
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 22px;
+        }
+
+        #formError {
+            color: #ad3027;
+            font-size: 12px;
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 800px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                display: flex;
+                overflow-x: auto;
+                gap: 5px;
+                padding: 10px;
+            }
+
+            .sidebar-title {
+                display: none;
+            }
+
+            .nav-button {
+                width: auto;
+                white-space: nowrap;
+            }
+
+            .page-title {
+                font-size: 43px;
+            }
+
+            .statistics {
+                gap: 8px;
+            }
+
+            .stat {
+                padding: 12px;
+            }
+
+            .panel {
+                padding: 17px;
+            }
+
+            .header-label {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Mirra<span>.</span>Photos</div>
+    <div class="header-label">Studio Management</div>
+</header>
+
+<div class="container">
+    <div class="layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-title">Administrare</div>
+            <nav id="menu"></nav>
+        </aside>
+
+        <main class="main-content">
+
+            <div class="eyebrow">Mirra Photos / Dashboard</div>
+
+            <h1 class="page-title" id="pageTitle">
+                Servicii
+            </h1>
+
+            <p class="description" id="description">
+                Gestionează serviciile și pachetele fotografice.
+            </p>
+
+            <div class="banner">
+                <div class="eyebrow">Behind the lens</div>
+                <h2>Caut emoții, stilizez realitatea.</h2>
+            </div>
+
+            <div class="statistics">
+
+                <div class="stat">
+                    <div class="stat-label">Înregistrări</div>
+                    <div class="stat-value" id="totalCount">—</div>
+                </div>
+
+                <div class="stat">
+                    <div class="stat-label">Tabele gestionate</div>
+                    <div class="stat-value">07</div>
+                </div>
+
+                <div class="stat">
+                    <div class="stat-label">PostgreSQL</div>
+                    <div class="stat-value" id="connectionStatus">
+                        —
+                    </div>
+                </div>
+
+            </div>
+
+            <section class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <div class="eyebrow">Database management</div>
+                        <h2 id="tableTitle">Servicii</h2>
+                    </div>
+
+                    <button class="primary-button" id="addButton">
+                        + Adaugă
+                    </button>
+
+                </div>
+
+                <div id="message" class="message"></div>
+
+                <div class="tools">
+                    <input
+                            type="search"
+                            id="search"
+                            placeholder="Caută în tabel..."
+                    >
+
+                    <span id="recordCount"></span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead id="tableHead"></thead>
+                        <tbody id="tableBody"></tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+</div>
+
+<!-- FORMULARUL CRUD -->
+
+<dialog id="modal">
+
+    <div class="dialog-header">
+        <h2 id="formTitle">Adaugă</h2>
+
+        <button class="secondary-button" id="closeButton">
+            Închide
+        </button>
+    </div>
+
+    <form id="dataForm">
+
+        <div id="formFields"></div>
+
+        <p id="formError"></p>
+
+        <div class="form-actions">
+            <button class="primary-button" type="submit" id="saveButton">
+                Salvează
+            </button>
+
+            <button class="secondary-button" type="button"
+                    id="cancelButton">
+                Anulează
+            </button>
+        </div>
+
+    </form>
+
+</dialog>
+
+<script>
+
+    // ==========================================
+    // CONFIGURAREA CELOR 7 TABELE
+    // ==========================================
+
+    const config = {
+        users: {
+            title: 'Utilizatori',
+            description: 'Conturile și rolurile utilizatorilor.',
+            fields: {
+                nume: 'text',
+                email: 'email',
+                rol: 'role',
+                parola: 'password'
+            },
+            required: ['nume', 'email', 'rol', 'parola']
+        },
+
+        services: {
+            title: 'Servicii',
+            description: 'Pachetele și prețurile fotografice.',
+            fields: {
+                nume_serviciu: 'text',
+                pret: 'number',
+                durata_minute: 'number',
+                descriere: 'textarea',
+                activ: 'boolean'
+            },
+            required: ['nume_serviciu', 'pret', 'durata_minute']
+        },
+
+        clients: {
+            title: 'Clienți',
+            description: 'Clienții și datele lor de contact.',
+            fields: {
+                user_id: 'ref:users',
+                telefon: 'text'
+            },
+            required: ['user_id']
+        },
+
+        photographers: {
+            title: 'Fotografi',
+            description: 'Fotografii și specializările lor.',
+            fields: {
+                user_id: 'ref:users',
+                specializare: 'text'
+            },
+            required: ['user_id']
+        },
+
+        bookings: {
+            title: 'Programări',
+            description: 'Rezervările și evenimentele fotografice.',
+            fields: {
+                client_id: 'ref:clients',
+                service_id: 'ref:services',
+                photographer_id: 'ref:photographers',
+                data_ora: 'datetime-local',
+                status: 'status'
+            },
+            required: ['client_id', 'service_id', 'data_ora']
+        },
+
+        reviews: {
+            title: 'Recenzii',
+            description: 'Recenziile lăsate după evenimente.',
+            fields: {
+                booking_id: 'ref:bookings',
+                rating: 'number',
+                comentariu: 'textarea'
+            },
+            required: ['booking_id', 'rating']
+        },
+
+        portfolio: {
+            title: 'Portofoliu',
+            description: 'Imaginile și proiectele fotografice.',
+            fields: {
+                titlu: 'text',
+                categorie: 'text',
+                url_imagine: 'text',
+                descriere: 'textarea'
+            },
+            required: ['titlu', 'categorie', 'url_imagine']
+        }
+    };
+
+    const labels = {
+        id: 'ID',
+        nume: 'Nume',
+        email: 'E-mail',
+        rol: 'Rol',
+        parola: 'Parolă',
+        nume_serviciu: 'Nume serviciu',
+        pret: 'Preț (lei)',
+        durata_minute: 'Durată (minute)',
+        descriere: 'Descriere',
+        activ: 'Activ',
+        user_id: 'Utilizator',
+        telefon: 'Telefon',
+        specializare: 'Specializare',
+        client_id: 'Client',
+        service_id: 'Serviciu',
+        photographer_id: 'Fotograf',
+        data_ora: 'Data și ora',
+        status: 'Status',
+        booking_id: 'Programare',
+        rating: 'Rating',
+        comentariu: 'Comentariu',
+        titlu: 'Titlu',
+        categorie: 'Categorie',
+        url_imagine: 'URL imagine'
+    };
+
+    // ==========================================
+    // VARIABILE ȘI FUNCȚII AJUTĂTOARE
+    // ==========================================
+
+    const $ = id => document.getElementById(id);
+
+    let currentTable = 'services';
+    let rows = [];
+    let editingId = null;
+    let relations = {};
+    let loadVersion = 0;
+
+    function createElement(tag, text) {
+        const element = document.createElement(tag);
+
+        if (text !== undefined) {
+            element.textContent = String(text);
+        }
+
+        return element;
+    }
+
+    function showMessage(text, error = false) {
+        $('message').textContent = text;
+        $('message').className =
+            'message ' + (error ? 'error' : 'success');
+    }
+
+    // ==========================================
+    // CONEXIUNEA CU API-UL NODE.JS
+    // ==========================================
+
+    async function api(url, options = {}) {
+        const response = await fetch(url, {
+            ...options,
+            headers: {
+                'Content-Type': 'application/json',
+                ...(options.headers || {})
+            }
+        });
+
+        const result = await response.json().catch(() => ({}));
+
+        if (!response.ok) {
+            throw new Error(
+                result.error || 'Eroare HTTP ' + response.status
+            );
+        }
+
+        return result;
+    }
+
+    // ==========================================
+    // DATA ȘI ORA
+    // ==========================================
+
+    // Backend-ul actual trimite uneori data în format ISO.
+    // Afișăm componentele datei fără formatul tehnic.
+
+    function dateParts(value) {
+        return String(value || '').match(
+            /^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})/
+        );
+    }
+
+    function formatDate(value) {
+        const parts = dateParts(value);
+
+        if (!parts) return '—';
+
+        return (
+            parts[3] + '.' +
+            parts[2] + '.' +
+            parts[1] + ', ' +
+            parts[4] + ':' +
+            parts[5]
+        );
+    }
+
+    function dateInput(value) {
+        const parts = dateParts(value);
+
+        if (!parts) return '';
+
+        return (
+            parts[1] + '-' +
+            parts[2] + '-' +
+            parts[3] + 'T' +
+            parts[4] + ':' +
+            parts[5]
+        );
+    }
+
+    // ==========================================
+    // RELAȚIILE DINTRE TABELE
+    // ==========================================
+
+    async function getRelation(table) {
+        if (!relations[table]) {
+            relations[table] = await api('/api/' + table);
+        }
+
+        return relations[table];
+    }
+
+    function relationName(table, id) {
+        if (id === null || id === undefined) {
+            return '—';
+        }
+
+        const record = (relations[table] || []).find(
+            item => Number(item.id) === Number(id)
+        );
+
+        if (!record) return '#' + id;
+
+        if (table === 'users') {
+            return record.nume;
+        }
+
+        if (table === 'services') {
+            return record.nume_serviciu;
+        }
+
+        if (table === 'bookings') {
+            return 'Programare #' + id;
+        }
+
+        if (table === 'clients' || table === 'photographers') {
+            const user = (relations.users || []).find(
+                item => item.id === record.user_id
+            );
+
+            return (user?.nume || table) + ' (#' + id + ')';
+        }
+
+        return '#' + id;
+    }
+
+    // ==========================================
+    // MENIUL
+    // ==========================================
+
+    function buildMenu() {
+        const menu = $('menu');
+        menu.replaceChildren();
+
+        for (const [table, details] of Object.entries(config)) {
+            const button = createElement('button', details.title);
+
+            button.className =
+                'nav-button ' +
+                (table === currentTable ? 'active' : '');
+
+            button.type = 'button';
+
+            button.onclick = () => {
+                currentTable = table;
+                $('search').value = '';
+                buildMenu();
+                loadData();
+            };
+
+            menu.append(button);
+        }
+    }
+
+    // ==========================================
+    // READ - CITIREA DIN POSTGRESQL
+    // ==========================================
+
+    async function loadData() {
+        const version = ++loadVersion;
+        const table = currentTable;
+
+        $('pageTitle').textContent = config[table].title;
+        $('tableTitle').textContent = config[table].title;
+
+        $('description').textContent =
+            config[table].description;
+
+        $('message').className = 'message';
+        $('tableHead').replaceChildren();
+        $('tableBody').replaceChildren();
+
+        $('totalCount').textContent = '—';
+        $('connectionStatus').textContent = '...';
+
+        try {
+            relations = {};
+
+            const relatedTables = Object.values(config[table].fields)
+                .filter(type => type.startsWith('ref:'))
+                .map(type => type.slice(4));
+
+            if (
+                relatedTables.includes('clients') ||
+                relatedTables.includes('photographers')
+            ) {
+                relatedTables.push('users');
+            }
+
+            const [data] = await Promise.all([
+                api('/api/' + table),
+                ...[...new Set(relatedTables)].map(getRelation)
+            ]);
+
+            if (version !== loadVersion) return;
+
+            rows = data;
+
+            $('totalCount').textContent = rows.length;
+            $('connectionStatus').textContent = 'OK';
+
+            renderTable();
+
+        } catch (error) {
+            if (version !== loadVersion) return;
+
+            $('connectionStatus').textContent = 'Eroare';
+
+            showMessage(
+                'Nu am putut încărca datele: ' + error.message,
+                true
+            );
+        }
+    }
+
+    // ==========================================
+    // AFIȘAREA DATELOR ÎN TABEL
+    // ==========================================
+
+    function renderTable() {
+        const table = currentTable;
+
+        const columns = [
+            'id',
+            ...Object.keys(config[table].fields)
+                .filter(field => field !== 'parola')
+        ];
+
+        const search = $('search').value
+            .trim()
+            .toLowerCase();
+
+        const filtered = rows.filter(row => {
+            const values = Object.values(row).join(' ').toLowerCase();
+
+            return values.includes(search);
+        });
+
+        $('recordCount').textContent =
+            filtered.length + ' înregistrări';
+
+        $('tableHead').replaceChildren();
+        $('tableBody').replaceChildren();
+
+        const header = createElement('tr');
+
+        [...columns, 'Acțiuni'].forEach(column => {
+            header.appendChild(
+                createElement('th', labels[column] || column)
+            );
+        });
+
+        $('tableHead').append(header);
+
+        if (filtered.length === 0) {
+            const tr = createElement('tr');
+
+            const td = createElement(
+                'td',
+                'Nu există înregistrări.'
+            );
+
+            td.colSpan = columns.length + 1;
+            tr.append(td);
+
+            $('tableBody').append(tr);
+            return;
+        }
+
+        filtered.forEach(row => {
+            const tr = createElement('tr');
+
+            columns.forEach(column => {
+                const td = createElement('td');
+
+                const value = row[column];
+                const type = config[table].fields[column];
+
+                if (column === 'data_ora') {
+                    td.textContent = formatDate(value);
+
+                } else if (type?.startsWith('ref:')) {
+                    td.textContent = relationName(
+                        type.slice(4),
+                        value
+                    );
+
+                } else if (
+                    column === 'activ' ||
+                    column === 'status'
+                ) {
+                    const span = createElement(
+                        'span',
+                        column === 'activ'
+                            ? (value ? 'Activ' : 'Inactiv')
+                            : String(value ?? '—').replaceAll('_', ' ')
+                    );
+
+                    const good =
+                        (column === 'activ' && value === true) ||
+                        value === 'confirmat' ||
+                        value === 'finalizat';
+
+                    span.className = 'status ' +
+                        (good ? 'good' : '');
+
+                    td.append(span);
+
+                } else {
+                    td.textContent = value ?? '—';
+                }
+
+                tr.append(td);
+            });
+
+            const actions = createElement('td');
+            actions.className = 'actions';
+
+            const edit = createElement('button', 'Editează');
+            edit.className = 'secondary-button';
+            edit.onclick = () => openForm(row);
+
+            const remove = createElement(
+                'button',
+                table === 'services' ? 'Dezactivează' : 'Șterge'
+            );
+
+            remove.className = 'secondary-button danger';
+            remove.onclick = () => deleteRow(row.id);
+
+            if (table === 'services' && row.activ === false) {
+                remove.disabled = true;
+            }
+
+            actions.append(edit, remove);
+            tr.append(actions);
+
+            $('tableBody').append(tr);
+        });
+    }
+
+    // ==========================================
+    // LISTELE DIN FORMULARE
+    // ==========================================
+
+    async function makeSelect(type, name, value) {
+        const select = createElement('select');
+
+        let options = [];
+
+        if (type === 'role') {
+            options = ['client', 'fotograf', 'admin']
+                .map(x => ({ id: x, text: x }));
+
+        } else if (type === 'status') {
+            options = [
+                'in_asteptare', 'confirmat', 'finalizat', 'anulat'
+            ].map(x => ({ id: x, text: x.replaceAll('_', ' ') }));
+
+        } else if (type === 'boolean') {
+            options = [
+                { id: 'true', text: 'Activ' },
+                { id: 'false', text: 'Inactiv' }
+            ];
+
+        } else {
+            const table = type.slice(4);
+            let records = await getRelation(table);
+
+            if (table === 'users' && currentTable === 'clients') {
+                records = records.filter(x => x.rol === 'client');
+            }
+
+            if (table === 'users' && currentTable === 'photographers') {
+                records = records.filter(x => x.rol === 'fotograf');
+            }
+
+            if (table === 'clients' || table === 'photographers') {
+                await getRelation('users');
+            }
+
+            options = [
+                { id: '', text: '— Selectează —' },
+                ...records.map(x => ({
+                    id: x.id,
+                    text: relationName(table, x.id)
+                }))
+            ];
+        }
+
+        options.forEach(option => {
+            const element = createElement('option', option.text);
+
+            element.value = option.id;
+            select.append(element);
+        });
+
+        select.name = name;
+
+        if (value !== undefined && value !== null) {
+            select.value = String(value);
+        } else if (type === 'status') {
+            select.value = 'in_asteptare';
+        } else if (type === 'boolean') {
+            select.value = 'true';
+        }
+
+        return select;
+    }
+
+    // ==========================================
+    // FORMULAR CREATE / UPDATE
+    // ==========================================
+
+    async function openForm(row = null) {
+        editingId = row ? row.id : null;
+
+        $('formTitle').textContent =
+            row ? 'Modifică înregistrarea' : 'Adaugă înregistrare';
+
+        $('formFields').replaceChildren();
+        $('formError').textContent = '';
+        $('addButton').disabled = true;
+
+        try {
+            for (const [name, type] of
+                Object.entries(config[currentTable].fields)) {
+
+                const wrapper = createElement('div');
+                wrapper.className = 'field';
+
+                const label = createElement(
+                    'label',
+                    labels[name] || name
+                );
+
+                let input;
+
+                if (
+                    type.startsWith('ref:') ||
+                    ['role', 'status', 'boolean'].includes(type)
+                ) {
+                    input = await makeSelect(
+                        type, name, row?.[name]
+                    );
+
+                } else if (type === 'textarea') {
+                    input = createElement('textarea');
+
+                } else {
+                    input = createElement('input');
+                    input.type = type;
+
+                    if (type === 'number') {
+                        input.step = name === 'pret' ? '0.01' : '1';
+
+                        if (name === 'rating') {
+                            input.min = 1;
+                            input.max = 5;
+                        }
+                    }
+                }
+
+                input.name = name;
+                input.id = 'field_' + name;
+                label.htmlFor = input.id;
+
+                input.required =
+                    config[currentTable].required.includes(name) &&
+                    (!row || name !== 'parola');
+
+                if (name === 'parola') {
+                    input.minLength = 8;
+                }
+
+                if (
+                    row &&
+                    !type.startsWith('ref:') &&
+                    !['role', 'status', 'boolean'].includes(type) &&
+                    name !== 'parola'
+                ) {
+                    input.value =
+                        name === 'data_ora'
+                            ? dateInput(row[name])
+                            : (row[name] ?? '');
+                }
+
+                wrapper.append(label, input);
+                $('formFields').append(wrapper);
+            }
+
+            $('modal').showModal();
+
+        } catch (error) {
+            showMessage(error.message, true);
+
+        } finally {
+            $('addButton').disabled = false;
+        }
+    }
+
+    // ==========================================
+    // SALVAREA ÎN POSTGRESQL
+    // ==========================================
+
+    $('dataForm').onsubmit = async event => {
+        event.preventDefault();
+
+        const data = {};
+
+        for (const [name, type] of
+            Object.entries(config[currentTable].fields)) {
+
+            const value = $('field_' + name).value;
+
+            if (name === 'parola' && !value) {
+                continue;
+            }
+
+            if (type === 'boolean') {
+                data[name] = value === 'true';
+
+            } else if (
+                type === 'number' ||
+                type.startsWith('ref:')
+            ) {
+                data[name] = value === '' ? null : Number(value);
+
+            } else {
+                data[name] = value === '' ? null : value;
+            }
+        }
+
+        $('saveButton').disabled = true;
+        $('formError').textContent = '';
+
+        try {
+            const url = '/api/' + currentTable +
+                (editingId ? '/' + editingId : '');
+
+            await api(url, {
+                method: editingId ? 'PUT' : 'POST',
+                body: JSON.stringify(data)
+            });
+
+            $('modal').close();
+            await loadData();
+
+            showMessage('Modificarea a fost salvată în PostgreSQL.');
+
+        } catch (error) {
+            $('formError').textContent = error.message;
+
+        } finally {
+            $('saveButton').disabled = false;
+        }
+    };
+
+    // ==========================================
+    // DELETE - ȘTERGEREA
+    // ==========================================
+
+    async function deleteRow(id) {
+        const message = currentTable === 'services'
+            ? 'Sigur vrei să dezactivezi serviciul?'
+            : 'Sigur vrei să ștergi? Pot fi șterse și date asociate.';
+
+        if (!confirm(message)) return;
+
+        try {
+            await api(
+                '/api/' + currentTable + '/' + id,
+                { method: 'DELETE' }
+            );
+
+            await loadData();
+
+            showMessage('Operația a fost efectuată.');
+
+        } catch (error) {
+            showMessage(error.message, true);
+        }
+    }
+
+    // ==========================================
+    // PORNIREA INTERFEȚEI
+    // ==========================================
+
+    $('addButton').onclick = () => openForm();
+
+    $('closeButton').onclick = () => $('modal').close();
+
+    $('cancelButton').onclick = () => $('modal').close();
+
+    $('search').oninput = renderTable;
+
+    buildMenu();
+    loadData();
+
+</script>
+
+</body>
+</html>
